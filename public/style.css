@@ -1,0 +1,9 @@
+body { font: 16px/1.5 system-ui, sans-serif; background: #f3f5f8; color: #1c2733; margin: 0; }
+main { max-width: 680px; margin: 32px auto; padding: 24px 32px; background: #fff; border: 1px solid #d8dee6; border-radius: 8px; }
+nav { display: flex; gap: 8px; margin-bottom: 16px; }
+nav a { padding: 8px 14px; border: 1px solid currentColor; border-radius: 6px; text-decoration: none; }
+.vulnerable { color: #a32020; } .secure { color: #17653a; }
+nav .vulnerable.actif { background: #a32020; color: #fff; } nav .secure.actif { background: #17653a; color: #fff; }
+label { display: block; margin: 10px 0; } input { display: block; width: 100%; box-sizing: border-box; padding: 8px; font: inherit; }
+button { padding: 8px 16px; font: inherit; cursor: pointer; } code { background: #eef1f5; padding: 2px 6px; }
+.resultat { padding: 10px 14px; background: #eef1f5; border-left: 4px solid #1c4f82; }
